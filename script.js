@@ -60,17 +60,48 @@ const translations = {
     contactLabel:"HABLEMOS",contactEyebrow:"¿TIENES UN PROYECTO EN MENTE?",contactTitle:"Hagamos que cada<br><em>palabra cuente.</em>",
     contactText:"Si buscas colaboración en traducción, localización, subtitulado o QA lingüístico, estaré encantada de hablar contigo.",contactButton:"Escríbeme",
     footerRights:"· Todos los derechos reservados.",backTop:"Volver arriba ↑"
+  },
+  fr: {
+    navAbout:"À propos",navExpertise:"Compétences",navWork:"Exemples",navContact:"Contact",
+    heroEyebrow:"LANGUE · SENS · QUALITÉ",heroTitle:"Des mots qui agissent.<br><em>Du sens qui voyage.</em>",
+    heroLead:"Des services linguistiques en espagnol pour des contenus naturels, authentiques et faciles à comprendre.",
+    heroButton:"Découvrir mon travail",heroLink:"Me contacter",heroBottom:"ANGLAIS VERS ESPAGNOL · ESPAGNOL LANGUE MATERNELLE",
+    aboutLabel:"QUELQUES MOTS SUR MOI",aboutTitle:"La langue ne se résume pas aux mots.<br><em>Elle crée des liens.</em>",
+    aboutP1:"Je suis spécialisée en langue espagnole et possède de l’expérience en traduction, localisation, adaptation de contenus audiovisuels et contrôle qualité linguistique.",
+    aboutP2:"Mon travail associe rigueur et attention particulière au sens, au ton et au naturel de la langue, afin que chaque contenu semble avoir été créé pour son public.",
+    aboutNote:"Basée en Espagne · Collaboration à distance avec des équipes internationales",
+    expertiseLabel:"MES SERVICES",expertiseTitle:"Domaines d’<em>expertise</em>",expertiseIntro:"Des services linguistiques axés sur la clarté, la précision et les personnes auxquelles le message s’adresse.",
+    service1Title:"Traduction et localisation",service1Text:"Traduction de l’anglais vers l’espagnol, adaptation culturelle, terminologie et contenus localisés et naturels.",
+    service2Title:"Contenus audiovisuels",service2Text:"Adaptation de vidéos, travaux linguistiques liés au doublage et révision linguistique de sous-titres.",
+    service3Title:"QA linguistique et révision",service3Text:"Relecture, révision de traductions et contrôles de précision, cohérence, fluidité et ton.",
+    service4Title:"PEMT et qualité linguistique de l’IA",service4Text:"Post-édition de traductions automatiques et évaluation de textes générés par l’IA : sens, clarté et naturel.",
+    service5Title:"Annotation linguistique",service5Text:"Révision, annotation et évaluation de données linguistiques selon les consignes de chaque projet.",
+    approachTitle:"Le naturel avant le littéral.",approachText:"Chaque choix doit préserver l’intention d’origine tout en produisant un espagnol clair, précis et adapté au contexte.",
+    workLabel:"EXEMPLES DE TRAVAIL",workTitle:"Un aperçu du <em>métier</em>",workIntro:"Quelques exemples illustrant mon approche des choix linguistiques. Il s’agit de démonstrations personnelles, et non de livrables clients.",
+    sampleType1:"TRADUCTION ET ADAPTATION",sampleType2:"QA LINGUISTIQUE",sampleType3:"RÉDACTION POUR SOUS-TITRES",
+    sample1Title:"Au-delà de la traduction mot à mot",sample2Title:"Préserver le ton voulu",sample3Title:"Clarté et concision",
+    sourceLabel:"SOURCE · EN",adaptedLabel:"ADAPTATION · ES",
+    sample1Explain:"L’expression est adaptée pour transmettre le même sens familier en espagnol naturel, plutôt que traduite littéralement.",
+    sample2Explain:"Un équivalent naturel conserve le ton amical et conversationnel. Une traduction trop littérale semblerait peu naturelle dans ce contexte.",
+    sample3Explain:"La version espagnole conserve le sens dans une formulation concise et facile à lire, un principe utile pour les sous-titres.",
+    workDisclaimer:"Exemples créés pour ce portfolio. Aucun contenu confidentiel de clients n’est présenté.",
+    experienceLabel:"PARCOURS PROFESSIONNEL",experienceTitle:"Expérience dans différents <em>projets linguistiques</em>",
+    experienceText:"J’ai contribué à des projets multilingues et liés à l’IA par l’intermédiaire de plateformes internationales : traduction, localisation, adaptation audiovisuelle, relecture, post-édition de traduction automatique et contrôle qualité linguistique.",
+    experienceSmall:"Les informations relatives aux projets et aux clients restent confidentielles lorsque nécessaire.",
+    contactLabel:"PRENONS CONTACT",contactEyebrow:"UN PROJET EN TÊTE ?",contactTitle:"Faisons compter<br><em>chaque mot.</em>",
+    contactText:"Pour toute collaboration en traduction, localisation, sous-titrage ou QA linguistique, n’hésitez pas à me contacter.",contactButton:"M’écrire",
+    footerRights:"· Tous droits réservés.",backTop:"Retour en haut ↑"
   }
 };
 let currentLang = "en";
 const toggle = document.getElementById("languageToggle");
 toggle.addEventListener("click", () => {
-  currentLang = currentLang === "en" ? "es" : "en";
+  currentLang = currentLang === "en" ? "es" : currentLang === "es" ? "fr" : "en";
   document.documentElement.lang = currentLang;
   document.querySelectorAll("[data-i18n]").forEach(el => {
     const key = el.dataset.i18n;
     if (translations[currentLang][key]) el.innerHTML = translations[currentLang][key];
   });
-  toggle.innerHTML = currentLang === "en" ? 'ES <span>↗</span>' : 'EN <span>↗</span>';
+  toggle.innerHTML = currentLang === "en" ? 'ES <span>↗</span>' : currentLang === "es" ? 'FR <span>↗</span>' : 'EN <span>↗</span>';
 });
 document.getElementById("year").textContent = new Date().getFullYear();

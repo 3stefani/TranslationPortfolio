@@ -1,14 +1,13 @@
-# Verba Studio — GitHub Pages portfolio
+# Words2Link — GitHub Pages portfolio
 
-A bilingual (English/Spanish), responsive one-page portfolio built with plain HTML, CSS and JavaScript.
+A trilingual (English/Spanish/French), responsive one-page portfolio built with plain HTML, CSS and JavaScript.
 
 ## Before publishing: personalize these details
 
-1. Open `index.html`.
-2. Find `YOUR_EMAIL@example.com` and replace it with your professional email address (it appears twice).
-3. Review the wording in both languages in `index.html` and `script.js`. Keep only services and experience that accurately describe your work.
-4. The brand name **Verba Studio** is a provisional working name. You can change the visible `verba.` wordmark, page title and footer if you choose another name.
-5. The three portfolio samples are illustrative examples created for this site. They are not claims about client projects.
+1. The contact email is currently set to `zerimar.estefani@gmail.com` in `index.html`.
+2. Review the wording in English, Spanish and French in `script.js`. Keep only services and experience that accurately describe your work.
+3. The brand name is **Words2Link**.
+4. The three portfolio samples are illustrative examples created for this site. They are not claims about client projects.
 
 ## Publish with GitHub Pages
 
